@@ -318,7 +318,7 @@
                 <&th_stickykp_slow_nonlazy__mo 15 LEFT_SHIFT>,
                 <&sticky_kp_slow_nonlazy LEFT_CONTROL>;
 
-            tapping-term-ms = <250>;
+            tapping-term-ms = <400>;
         };
 
         tapdance_left_left: tapdance_left_left {
