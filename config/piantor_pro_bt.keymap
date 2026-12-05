@@ -304,7 +304,7 @@
             label = "TAPDANCE_LEFT_CENTER";
             #binding-cells = <0>;
             bindings =
-                <&taphold_kp_mo_hold 11 SPACE>,
+                <&taphold_kp_mo_hold 12 SPACE>,
                 <&sticky_kp_slow LEFT_CONTROL>;
 
             tapping-term-ms = <250>;
@@ -315,7 +315,7 @@
             label = "TAPDANCE_LEFT_RIGHT";
             #binding-cells = <0>;
             bindings =
-                <&th_stickykp_slow_nonlazy__mo 14 LEFT_SHIFT>,
+                <&th_stickykp_slow_nonlazy__mo 15 LEFT_SHIFT>,
                 <&sticky_kp_slow_nonlazy LEFT_CONTROL>;
 
             tapping-term-ms = <250>;
@@ -325,7 +325,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TAPDANCE_LEFT_LEFT";
             #binding-cells = <0>;
-            bindings = <&th_kp_mmleftnavnum 0 ENTER>, <&tog 13>;
+            bindings = <&th_kp_mmleftnavnum 0 ENTER>, <&tog 14>;
 
             tapping-term-ms = <250>;
         };
@@ -333,7 +333,7 @@
         mm_left_nav_num: mm_left_nav_num {
             compatible = "zmk,behavior-mod-morph";
             label = "MM_LEFT_NAV_NUM";
-            bindings = <&mo 13>, <&mo 16>;
+            bindings = <&mo 14>, <&mo 16>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT)>;
@@ -376,7 +376,7 @@
         compatible = "zmk,combos";
 
         tools {
-            bindings = <&taphold_stickylayer_slow_mo 8 8>;
+            bindings = <&taphold_stickylayer_slow_mo 9 9>;
             key-positions = <38 39>;
         };
 
@@ -396,12 +396,12 @@
         };
 
         left_hand_mod {
-            bindings = <&stickylayer_basic 12>;
+            bindings = <&stickylayer_basic 13>;
             key-positions = <13 15>;
         };
 
         left_hand {
-            bindings = <&tog 10>;
+            bindings = <&tog 11>;
             key-positions = <36 37>;
         };
 
@@ -445,7 +445,7 @@
             //                    | GUI | LWR | SPC | ENT | RSE  | ALT |
 
             bindings = <
-&kp LEFT_META  &kp Q  &kp W  &kp F  &kp P  &kp B  &kp J  &kp L  &kp O  &kp U  &kp DEL  &kp PRINTSCREEN  &mm_backspace_del  &kp K  &kp R  &kp S  &kp T  &kp G  &kp M  &kp N  &kp E  &kp I  &kp A  &kp TAB  &taphold_kp_kp_hold LCTRL ESCAPE  &kp Z  &kp Y  &kp C  &kp D  &kp V  &kp X  &kp H  &taphold_e COMMA SEMI  &taphold_a PERIOD APOS  &kp SLASH  &taphold_caps CAPSLOCK LGUI  &taphold_stickykp_slow__mo 7 LCTRL  &taphold_kp_mo 2 SPACE  &taphold_stickykp_kp_und_ling LSHIFT LSHIFT  &mm_keyrepeat__mo_function  &taphold_stickylayer_slow_mo 1 1  &taphold_enter_number 15 ENTER
+&kp LEFT_META  &kp Q  &kp W  &kp F  &kp P  &kp B  &kp J  &kp L  &kp O  &kp U  &kp DEL  &kp PRINTSCREEN  &mm_backspace_del  &kp K  &kp R  &kp S  &kp T  &kp G  &kp M  &kp N  &kp E  &kp I  &kp A  &kp TAB  &taphold_kp_kp_hold LCTRL ESCAPE  &kp Z  &kp Y  &kp C  &kp D  &kp V  &kp X  &kp H  &taphold_e COMMA SEMI  &taphold_a PERIOD APOS  &kp SLASH  &taphold_caps CAPSLOCK LGUI  &taphold_stickykp_slow__mo 7 LCTRL  &taphold_kp_mo 2 SPACE  &taphold_stickykp_kp_und_ling LSHIFT LSHIFT  &mm_keyrepeat__mo_function  &taphold_stickylayer_slow_mo 1 1  &taphold_enter_number 8 ENTER
             >;
         };
 
@@ -511,6 +511,14 @@
             label = "NAV";
         };
 
+        number {
+            bindings = <
+&none  &kp COMMA  &kp N7  &kp N8  &kp N9  &none  &none  &none  &none  &none  &none  &trans  &trans  &kp GRAVE  &kp N4  &kp N5  &kp N6  &sticky_kp_slow LC(LMETA)  &none  &kp LSHFT  &kp LCTRL  &kp LALT  &kp LGUI  &none  &tapdance_esc_to0  &kp DOT  &kp N1  &kp N2  &kp N3  &none  &none  &kp LS(NUMBER_6)  &kp RA(SLASH)  &kp LS(NUMBER_3)  &kp SLASH  &kp LS(N7)  &trans  &trans  &trans  &trans  &trans  &tapdance_enter_number_back
+            >;
+
+            label = "NUM";
+        };
+
         tools {
             display-name = "TOOLS";
             bindings = <
@@ -520,7 +528,7 @@
 
         mouse {
             bindings = <
-&none  &none  &mkp LCLK  &mmv MOVE_UP  &mkp RCLK  &msc SCRL_UP  &none  &none  &none  &none  &none  &none  &msc SCRL_LEFT  &msc SCRL_RIGHT  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc SCRL_DOWN  &none  &kp LSHIFT  &kp LCTRL  &kp LALT  &kp LGUI  &none  &tapdance_esc_to0  &mkp LCLK  &mkp MB4  &mkp MCLK  &mkp MB5  &to 9  &none  &none  &none  &none  &none  &none  &trans  &trans  &trans  &trans  &trans  &trans
+&none  &none  &mkp LCLK  &mmv MOVE_UP  &mkp RCLK  &msc SCRL_UP  &none  &none  &none  &none  &none  &none  &msc SCRL_LEFT  &msc SCRL_RIGHT  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc SCRL_DOWN  &none  &kp LSHIFT  &kp LCTRL  &kp LALT  &kp LGUI  &none  &tapdance_esc_to0  &mkp LCLK  &mkp MB4  &mkp MCLK  &mkp MB5  &to 10  &none  &none  &none  &none  &none  &none  &trans  &trans  &trans  &trans  &trans  &trans
             >;
 
             label = "MOUSE";
@@ -529,7 +537,7 @@
         left_hand_main {
             display-name = "QWERTY";
             bindings = <
-&taphold_caps CAPSLOCK 0  &kp Q  &kp U  &kp I  &kp O  &tog 16  &trans  &trans  &trans  &trans  &trans  &to 0  &mm_backspace_del  &kp R  &taphold_kp_kp_tap SLASH T  &taphold_kp_kp_tap PERIOD N  &taphold_kp_kp_tap COMMA E  &kp K  &trans  &trans  &trans  &trans  &trans  &trans  &taphold_kp_kp_hold LCTRL ESCAPE  &taphold_kp_kp_tap LS(NUMBER_6) D  &taphold_kp_kp_tap RA(SLASH) S  &taphold_kp_kp_tap LS(NUMBER_3) H  &taphold_kp_kp_tap LS(N5) A  &key_repeat  &trans  &trans  &trans  &trans  &trans  &trans  &tapdance_left_left  &taphold_kp_mo_hold 11 SPACE  &tapdance_left_right  &trans  &trans  &trans
+&taphold_caps CAPSLOCK 0  &kp Q  &kp U  &kp I  &kp O  &tog 16  &trans  &trans  &trans  &trans  &trans  &to 0  &mm_backspace_del  &kp R  &taphold_kp_kp_tap SLASH T  &taphold_kp_kp_tap PERIOD N  &taphold_kp_kp_tap COMMA E  &kp K  &trans  &trans  &trans  &trans  &trans  &trans  &taphold_kp_kp_hold LCTRL ESCAPE  &taphold_kp_kp_tap LS(NUMBER_6) D  &taphold_kp_kp_tap RA(SLASH) S  &taphold_kp_kp_tap LS(NUMBER_3) H  &taphold_kp_kp_tap LS(N5) A  &key_repeat  &trans  &trans  &trans  &trans  &trans  &trans  &tapdance_left_left  &taphold_kp_mo_hold 12 SPACE  &tapdance_left_right  &trans  &trans  &trans
             >;
         };
 
@@ -547,7 +555,7 @@
 
         left_hand_nav {
             bindings = <
-&kp C_PLAY_PAUSE  &kp PG_UP  &kp PAGE_DOWN  &kp HOME  &kp END  &none  &trans  &trans  &trans  &trans  &trans  &trans  &mm_volume  &kp LEFT_ARROW  &kp DOWN  &kp UP_ARROW  &kp RIGHT  &taphold_kp_kp_hold LEFT_CONTROL LEFT_CONTROL  &trans  &trans  &trans  &trans  &trans  &trans  &kp C_VOLUME_DOWN  &sticky_kp_slow LMETA  &sticky_kp_slow LEFT_ALT  &sticky_kp_slow LEFT_CONTROL  &sticky_kp_slow LEFT_SHIFT  &none  &trans  &trans  &trans  &trans  &trans  &trans  &kp ENTER  &tog 13  &kp LEFT_SHIFT  &trans  &trans  &trans
+&kp C_PLAY_PAUSE  &kp PG_UP  &kp PAGE_DOWN  &kp HOME  &kp END  &none  &trans  &trans  &trans  &trans  &trans  &trans  &mm_volume  &kp LEFT_ARROW  &kp DOWN  &kp UP_ARROW  &kp RIGHT  &taphold_kp_kp_hold LEFT_CONTROL LEFT_CONTROL  &trans  &trans  &trans  &trans  &trans  &trans  &kp C_VOLUME_DOWN  &sticky_kp_slow LMETA  &sticky_kp_slow LEFT_ALT  &sticky_kp_slow LEFT_CONTROL  &sticky_kp_slow LEFT_SHIFT  &none  &trans  &trans  &trans  &trans  &trans  &trans  &kp ENTER  &tog 14  &kp LEFT_SHIFT  &trans  &trans  &trans
             >;
         };
 
@@ -555,14 +563,6 @@
             bindings = <
 &trans  &taphold_kp_kp_tap (RA(Q)) RA(G)  &taphold_kp_kp_tap (RA(W)) RA(Z)  &taphold_kp_kp_tap (RA(C)) RA(N)  &taphold_kp_kp_tap (RA(N7)) LS(N9)  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LS(NUMBER_1)  &taphold_kp_kp_tap (RA(NUMBER_1)) RA(F)  &taphold_kp_kp_tap (LS(NUMBER_4)) RA(NON_US_BSLH)  &taphold_kp_kp_tap (LS(N7)) RA(B)  &taphold_kp_kp_tap (RA(COMMA)) LS(N8)  &kp LS(NUMBER_2)  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &taphold_kp_kp_tap (RA(NUMBER_3)) RA(N0)  &taphold_kp_kp_tap (RA(SEMI)) RA(MINUS)  &taphold_kp_kp_tap (RA(X)) RA(N9)  &kp RA(V)  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LS(N7)  &trans  &trans  &trans  &trans
             >;
-        };
-
-        number {
-            bindings = <
-&none  &kp COMMA  &kp N7  &kp N8  &kp N9  &none  &none  &none  &none  &none  &none  &trans  &trans  &kp GRAVE  &kp N4  &kp N5  &kp N6  &sticky_kp_slow LC(LMETA)  &none  &kp LSHFT  &kp LCTRL  &kp LALT  &kp LGUI  &none  &tapdance_esc_to0  &kp DOT  &kp N1  &kp N2  &kp N3  &none  &none  &kp LS(NUMBER_6)  &kp RA(SLASH)  &kp LS(NUMBER_3)  &kp SLASH  &kp LS(N7)  &trans  &trans  &trans  &trans  &trans  &tapdance_enter_number_back
-            >;
-
-            label = "NUM";
         };
 
         left_hand_num {
@@ -583,8 +583,8 @@
         compatible = "zmk,conditional-layers";
 
         mouse {
-            if-layers = <7 15>;
-            then-layer = <9>;
+            if-layers = <7 8>;
+            then-layer = <10>;
         };
     };
 };
