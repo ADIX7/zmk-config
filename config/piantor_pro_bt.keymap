@@ -564,7 +564,7 @@
 
         left_hand_nav {
             bindings = <
-&kp C_PLAY_PAUSE  &kp PG_UP  &kp PAGE_DOWN  &kp HOME  &kp END  &none  &trans  &trans  &trans  &trans  &trans  &trans  &mm_volume  &kp LEFT_ARROW  &kp DOWN  &kp UP_ARROW  &kp RIGHT  &none  &trans  &trans  &trans  &trans  &trans  &trans  &tapdance_vol_tog_lefthandnav  &sticky_kp_slow LMETA  &sticky_kp_slow LEFT_ALT  &sticky_kp_slow LEFT_CONTROL  &sticky_kp_slow LEFT_SHIFT  &none  &trans  &trans  &trans  &trans  &trans  &trans  &kp ENTER  &tog 14  &kp LEFT_SHIFT  &trans  &trans  &trans
+&kp C_PLAY_PAUSE  &kp PG_UP  &kp PAGE_DOWN  &kp HOME  &kp END  &none  &trans  &trans  &trans  &trans  &trans  &trans  &mm_volume  &kp LEFT_ARROW  &kp DOWN  &kp UP_ARROW  &kp RIGHT  &none  &trans  &trans  &trans  &trans  &trans  &trans  &kp C_VOLUME_DOWN  &sticky_kp_slow LMETA  &sticky_kp_slow LEFT_ALT  &sticky_kp_slow LEFT_CONTROL  &sticky_kp_slow LEFT_SHIFT  &none  &trans  &trans  &trans  &trans  &trans  &trans  &kp ENTER  &tog 14  &kp LEFT_SHIFT  &trans  &trans  &trans
             >;
         };
 
