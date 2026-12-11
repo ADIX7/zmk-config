@@ -315,19 +315,43 @@
             label = "TAPDANCE_LEFT_RIGHT";
             #binding-cells = <0>;
             bindings =
-                <&th_stickykp_slow_nonlazy__mo 15 LEFT_SHIFT>,
+                <&sticky_kp_slow_nonlazy LEFT_SHIFT>,
                 <&sticky_kp_slow_nonlazy LEFT_CONTROL>;
 
-            tapping-term-ms = <400>;
+            tapping-term-ms = <350>;
         };
 
         tapdance_left_left: tapdance_left_left {
             compatible = "zmk,behavior-tap-dance";
             label = "TAPDANCE_LEFT_LEFT";
             #binding-cells = <0>;
-            bindings = <&th_kp_mmleftnavnum 0 ENTER>, <&tog 14>;
+            bindings = <&kp ENTER>, <&tog 14>;
 
-            tapping-term-ms = <250>;
+            tapping-term-ms = <350>;
+        };
+
+        th_left_enter_navnum: th_left_enter_navnum {
+            compatible = "zmk,behavior-hold-tap";
+            label = "TH_LEFT_ENTER_NAVNUM";
+            #binding-cells = <2>;
+            bindings = <&mm_left_nav_num>, <&tapdance_left_left>;
+
+            hold-while-undecided;
+            flavor = "hold-preferred";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <450>;
+        };
+
+        th_left_shift_ctrl_symbols: th_left_shift_ctrl_symbols {
+            compatible = "zmk,behavior-hold-tap";
+            label = "TH_LEFT_SHIFT_CTRL_SYMBOLS";
+            #binding-cells = <2>;
+            bindings = <&mo>, <&tapdance_left_right>;
+
+            hold-while-undecided;
+            flavor = "hold-preferred";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <450>;
         };
 
         mm_left_nav_num: mm_left_nav_num {
@@ -545,7 +569,7 @@
         left_hand_main {
             display-name = "QWERTY";
             bindings = <
-&taphold_caps CAPSLOCK 0  &kp Q  &kp U  &kp O  &kp I  &tog 16  &trans  &trans  &trans  &trans  &trans  &to 0  &mm_backspace_del  &kp R  &taphold_kp_kp_tap SLASH T  &taphold_kp_kp_tap PERIOD N  &taphold_kp_kp_tap COMMA E  &kp K  &trans  &trans  &trans  &trans  &trans  &trans  &taphold_kp_kp_hold LCTRL ESCAPE  &taphold_kp_kp_tap LS(NUMBER_6) D  &taphold_kp_kp_tap RA(SLASH) S  &taphold_kp_kp_tap LS(NUMBER_3) H  &taphold_kp_kp_tap LS(N5) A  &key_repeat  &trans  &trans  &trans  &trans  &trans  &trans  &tapdance_left_left  &taphold_kp_mo_hold 12 SPACE  &tapdance_left_right  &trans  &trans  &trans
+&taphold_caps CAPSLOCK 0  &kp Q  &kp U  &kp O  &kp I  &tog 16  &trans  &trans  &trans  &trans  &trans  &to 0  &mm_backspace_del  &kp R  &taphold_kp_kp_tap SLASH T  &taphold_kp_kp_tap PERIOD N  &taphold_kp_kp_tap COMMA E  &kp K  &trans  &trans  &trans  &trans  &trans  &trans  &taphold_kp_kp_hold LCTRL ESCAPE  &taphold_kp_kp_tap LS(NUMBER_6) D  &taphold_kp_kp_tap RA(SLASH) S  &taphold_kp_kp_tap LS(NUMBER_3) H  &taphold_kp_kp_tap LS(N5) A  &key_repeat  &trans  &trans  &trans  &trans  &trans  &trans  &th_left_enter_navnum 0 0  &taphold_kp_mo_hold 12 SPACE  &th_left_shift_ctrl_symbols 15 0  &trans  &trans  &trans
             >;
         };
 
