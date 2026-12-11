@@ -344,7 +344,6 @@
             label = "TH_KP_MMLEFTNAVNUM";
             #binding-cells = <2>;
             hold-while-undecided;
-            hold-trigger-on-release;
             flavor = "balanced";
             tapping-term-ms = <250>;
             bindings = <&mm_left_nav_num>, <&kp>;
